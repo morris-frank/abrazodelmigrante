@@ -880,7 +880,6 @@ main,
 	display: block;
 	padding-left: 1.6rem;
 	text-decoration: none;
-	border-left: 3px dashed rgb(35 27 23 / 0.35);
 	transition: transform 120ms ease;
 }
 
@@ -953,12 +952,14 @@ main,
 
 .footer-links a {
 	text-decoration: none;
-	border-bottom: 2px solid transparent;
+	text-decoration-thickness: 2px;
+	text-underline-offset: 0.2em;
 }
 
 .footer-links a:hover,
 .footer-links a:focus-visible {
-	border-bottom-color: var(--ink);
+	text-decoration-line: underline;
+	text-decoration-color: var(--ink);
 }
 
 .footer-meta {
